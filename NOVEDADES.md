@@ -1,3 +1,3 @@
-# Sin datos nuevos (2026-11-29 08:43)
+# Sin datos nuevos (2026-11-30 11:04)
 
 Ninguna serie mensual, trimestral o anual trajo un periodo nuevo. Las diarias se actualizan sin aviso.
