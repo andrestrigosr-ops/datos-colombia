@@ -1,1 +1,10 @@
-"clave"
+"clave","id","tablero","nombre","periodicidad","periodo_anterior","periodo_nuevo","valor"
+"bienes_serv","15135","externo","Balanza de pagos - Balanza Comercial de Bienes y Servicios - trimestral","Trimestral","2026-06-30","2026-09-30",-7750.09
+"cc","15136","externo","Balanza de pagos - Cuenta corriente - trimestral","Trimestral","2026-06-30","2026-09-30",-6964.74
+"cc_pib","15290","externo","Cuenta corriente, porcentaje del PIB, trimestral","Trimestral","2026-06-30","2026-09-30",-4.4
+"ied","15133","externo","Balanza de pagos - Flujo de Inversión Extranjera Directa en Colombia - trimestral","Trimestral","2026-06-30","2026-09-30",4008.47
+"ied_minero","15369","externo","Flujo de Inversión Extranjera Directa en sector Minero (no incluye Petróleo)","Trimestral","2026-06-30","2026-09-30",56.02
+"ied_petrolero","15377","externo","Flujo de Inversión Extranjera Directa en sector Petrolero","Trimestral","2026-06-30","2026-09-30",795.06
+"ingreso_prim","15140","externo","Balanza de pagos - Ingreso Primario (Renta Factorial) - trimestral","Trimestral","2026-06-30","2026-09-30",-3663.82
+"ingreso_sec","15141","externo","Balanza de pagos - Ingreso Secundario (Transferencias corrientes) - trimestral","Trimestral","2026-06-30","2026-09-30",4449.17
+"tdi","15360","externo","Índice de términos de intercambio, según índices encadenados de precios de exportación e importación","Mensual","2026-08-31","2026-09-30",178.57
