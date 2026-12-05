@@ -1,5 +1,5 @@
-# Datos nuevos del Banco de la República (2026-12-04 00:30)
+# Datos nuevos del Banco de la República (2026-12-05 08:41)
 
-- **Flujo de inversión extranjera de cartera en el mercado local colombiano** (externo): nuevo dato de 2026-09-30, valor 438,85. Antes llegaba hasta 2026-06-30.
+- **Remesas por país de origen** (externo): 35 países con dato de 2026-09-30.
 
 Tableros para actualizar: externo.

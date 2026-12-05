@@ -15136,6 +15136,7 @@
 "ibr_on","15324","monetaria","2026-12-01",12.259
 "ibr_on","15324","monetaria","2026-12-02",12.262
 "ibr_on","15324","monetaria","2026-12-03",12.262
+"ibr_on","15324","monetaria","2026-12-04",12.276
 "ibr_1m","15325","monetaria","2012-08-01",5.071
 "ibr_1m","15325","monetaria","2012-08-02",5.093
 "ibr_1m","15325","monetaria","2012-08-03",5.104
@@ -18631,6 +18632,7 @@
 "ibr_1m","15325","monetaria","2026-12-01",12.259
 "ibr_1m","15325","monetaria","2026-12-02",12.268
 "ibr_1m","15325","monetaria","2026-12-03",12.27
+"ibr_1m","15325","monetaria","2026-12-04",12.306
 "ibr_3m","15326","monetaria","2012-08-01",4.903
 "ibr_3m","15326","monetaria","2012-08-02",4.914
 "ibr_3m","15326","monetaria","2012-08-03",4.913
@@ -22126,6 +22128,7 @@
 "ibr_3m","15326","monetaria","2026-12-01",12.387
 "ibr_3m","15326","monetaria","2026-12-02",12.381
 "ibr_3m","15326","monetaria","2026-12-03",12.379
+"ibr_3m","15326","monetaria","2026-12-04",12.437
 "ibr_6m","16561","monetaria","2016-05-23",7.388
 "ibr_6m","16561","monetaria","2016-05-24",7.406
 "ibr_6m","16561","monetaria","2016-05-25",7.401
@@ -24694,6 +24697,7 @@
 "ibr_6m","16561","monetaria","2026-12-01",12.422
 "ibr_6m","16561","monetaria","2026-12-02",12.407
 "ibr_6m","16561","monetaria","2026-12-03",12.408
+"ibr_6m","16561","monetaria","2026-12-04",12.46
 "tib","89","monetaria","2008-04-01",9.65
 "tib","89","monetaria","2008-04-02",9.67
 "tib","89","monetaria","2008-04-03",9.69
@@ -29231,6 +29235,7 @@
 "tib","89","monetaria","2026-11-30",12.25
 "tib","89","monetaria","2026-12-01",12.22
 "tib","89","monetaria","2026-12-02",12.24
+"tib","89","monetaria","2026-12-03",12.24
 "dtf","65","monetaria","1984-01-20",36.45
 "dtf","65","monetaria","1984-01-27",36.21
 "dtf","65","monetaria","1984-02-03",35.95
@@ -31469,6 +31474,7 @@
 "dtf","65","monetaria","2026-11-20",10.76
 "dtf","65","monetaria","2026-11-27",10.73
 "dtf","65","monetaria","2026-12-04",10.7
+"dtf","65","monetaria","2026-12-11",10.76
 "trm","1","monetaria","1991-11-27",693.32
 "trm","1","monetaria","1991-11-28",693.99
 "trm","1","monetaria","1991-11-29",694.7
@@ -44259,6 +44265,10 @@
 "trm","1","monetaria","2026-12-01",3495.77
 "trm","1","monetaria","2026-12-02",3490.6
 "trm","1","monetaria","2026-12-03",3468.37
+"trm","1","monetaria","2026-12-04",3517.43
+"trm","1","monetaria","2026-12-05",3523.12
+"trm","1","monetaria","2026-12-06",3523.12
+"trm","1","monetaria","2026-12-07",3523.12
 "uvr","850","monetaria","2000-01-01",103.3396
 "uvr","850","monetaria","2000-01-02",103.3556
 "uvr","850","monetaria","2000-01-03",103.3715
@@ -58695,6 +58705,7 @@
 "colcap","6","monetaria","2026-12-01",2420.67
 "colcap","6","monetaria","2026-12-02",2361.93
 "colcap","6","monetaria","2026-12-03",2336.76
+"colcap","6","monetaria","2026-12-04",2343.94
 "m1","168","monetaria","1984-01-31",370.88
 "m1","168","monetaria","1984-02-29",363.27
 "m1","168","monetaria","1984-03-31",364.95
@@ -63431,6 +63442,7 @@
 "remesas_pais:alemania","17377","externo","2025-12-31",35.42
 "remesas_pais:alemania","17377","externo","2026-03-31",34.95
 "remesas_pais:alemania","17377","externo","2026-06-30",35.78
+"remesas_pais:alemania","17377","externo","2026-09-30",35.36
 "remesas_pais:argentina","17378","externo","2005-03-31",0.56
 "remesas_pais:argentina","17378","externo","2005-06-30",0.7
 "remesas_pais:argentina","17378","externo","2005-09-30",0.66
@@ -63517,6 +63529,7 @@
 "remesas_pais:argentina","17378","externo","2025-12-31",8.51
 "remesas_pais:argentina","17378","externo","2026-03-31",9.01
 "remesas_pais:argentina","17378","externo","2026-06-30",9.07
+"remesas_pais:argentina","17378","externo","2026-09-30",8.88
 "remesas_pais:aruba","17379","externo","2005-03-31",4.68
 "remesas_pais:aruba","17379","externo","2005-06-30",4.52
 "remesas_pais:aruba","17379","externo","2005-09-30",7.57
@@ -63603,6 +63616,7 @@
 "remesas_pais:aruba","17379","externo","2025-12-31",14.7
 "remesas_pais:aruba","17379","externo","2026-03-31",14.14
 "remesas_pais:aruba","17379","externo","2026-06-30",13.06
+"remesas_pais:aruba","17379","externo","2026-09-30",13.15
 "remesas_pais:australia","17380","externo","2005-03-31",0
 "remesas_pais:australia","17380","externo","2005-06-30",0
 "remesas_pais:australia","17380","externo","2005-09-30",0
@@ -63689,6 +63703,7 @@
 "remesas_pais:australia","17380","externo","2025-12-31",50.02
 "remesas_pais:australia","17380","externo","2026-03-31",51.67
 "remesas_pais:australia","17380","externo","2026-06-30",53.41
+"remesas_pais:australia","17380","externo","2026-09-30",53.13
 "remesas_pais:bolivia","17381","externo","2005-03-31",0
 "remesas_pais:bolivia","17381","externo","2005-06-30",0.02
 "remesas_pais:bolivia","17381","externo","2005-09-30",0
@@ -63775,6 +63790,7 @@
 "remesas_pais:bolivia","17381","externo","2025-12-31",10.96
 "remesas_pais:bolivia","17381","externo","2026-03-31",9.93
 "remesas_pais:bolivia","17381","externo","2026-06-30",10.88
+"remesas_pais:bolivia","17381","externo","2026-09-30",10.88
 "remesas_pais:brasil","17382","externo","2005-03-31",0.01
 "remesas_pais:brasil","17382","externo","2005-06-30",0.02
 "remesas_pais:brasil","17382","externo","2005-09-30",0.09
@@ -63861,6 +63877,7 @@
 "remesas_pais:brasil","17382","externo","2025-12-31",51.25
 "remesas_pais:brasil","17382","externo","2026-03-31",52.11
 "remesas_pais:brasil","17382","externo","2026-06-30",52.85
+"remesas_pais:brasil","17382","externo","2026-09-30",52.28
 "remesas_pais:belgica","17383","externo","2005-03-31",0.7
 "remesas_pais:belgica","17383","externo","2005-06-30",1.06
 "remesas_pais:belgica","17383","externo","2005-09-30",1.22
@@ -63947,6 +63964,7 @@
 "remesas_pais:belgica","17383","externo","2025-12-31",8.72
 "remesas_pais:belgica","17383","externo","2026-03-31",8.19
 "remesas_pais:belgica","17383","externo","2026-06-30",8.25
+"remesas_pais:belgica","17383","externo","2026-09-30",8.27
 "remesas_pais:canada","17384","externo","2005-03-31",2.62
 "remesas_pais:canada","17384","externo","2005-06-30",3.4
 "remesas_pais:canada","17384","externo","2005-09-30",3.43
@@ -64033,6 +64051,7 @@
 "remesas_pais:canada","17384","externo","2025-12-31",84.46
 "remesas_pais:canada","17384","externo","2026-03-31",85.98
 "remesas_pais:canada","17384","externo","2026-06-30",85.95
+"remesas_pais:canada","17384","externo","2026-09-30",85.08
 "remesas_pais:chile","17385","externo","2005-03-31",0.55
 "remesas_pais:chile","17385","externo","2005-06-30",0.71
 "remesas_pais:chile","17385","externo","2005-09-30",0.74
@@ -64119,6 +64138,7 @@
 "remesas_pais:chile","17385","externo","2025-12-31",143.59
 "remesas_pais:chile","17385","externo","2026-03-31",136.21
 "remesas_pais:chile","17385","externo","2026-06-30",136.52
+"remesas_pais:chile","17385","externo","2026-09-30",135.41
 "remesas_pais:china","17386","externo","2005-03-31",0
 "remesas_pais:china","17386","externo","2005-06-30",0
 "remesas_pais:china","17386","externo","2005-09-30",0.72
@@ -64205,6 +64225,7 @@
 "remesas_pais:china","17386","externo","2025-12-31",0.79
 "remesas_pais:china","17386","externo","2026-03-31",1.02
 "remesas_pais:china","17386","externo","2026-06-30",1.12
+"remesas_pais:china","17386","externo","2026-09-30",1.16
 "remesas_pais:costa_rica","17387","externo","2005-03-31",6.5
 "remesas_pais:costa_rica","17387","externo","2005-06-30",7.78
 "remesas_pais:costa_rica","17387","externo","2005-09-30",8.49
@@ -64291,6 +64312,7 @@
 "remesas_pais:costa_rica","17387","externo","2025-12-31",16.3
 "remesas_pais:costa_rica","17387","externo","2026-03-31",17.13
 "remesas_pais:costa_rica","17387","externo","2026-06-30",18.04
+"remesas_pais:costa_rica","17387","externo","2026-09-30",17.78
 "remesas_pais:curazao","17388","externo","2005-03-31",0.14
 "remesas_pais:curazao","17388","externo","2005-06-30",0.35
 "remesas_pais:curazao","17388","externo","2005-09-30",0.65
@@ -64377,6 +64399,7 @@
 "remesas_pais:curazao","17388","externo","2025-12-31",6.75
 "remesas_pais:curazao","17388","externo","2026-03-31",6.78
 "remesas_pais:curazao","17388","externo","2026-06-30",6.85
+"remesas_pais:curazao","17388","externo","2026-09-30",6.88
 "remesas_pais:ecuador","17389","externo","2005-03-31",16.9
 "remesas_pais:ecuador","17389","externo","2005-06-30",19.39
 "remesas_pais:ecuador","17389","externo","2005-09-30",19.16
@@ -64463,6 +64486,7 @@
 "remesas_pais:ecuador","17389","externo","2025-12-31",81.65
 "remesas_pais:ecuador","17389","externo","2026-03-31",83.79
 "remesas_pais:ecuador","17389","externo","2026-06-30",85.37
+"remesas_pais:ecuador","17389","externo","2026-09-30",84.51
 "remesas_pais:emiratos_arabes_unidos","17390","externo","2005-03-31",0.02
 "remesas_pais:emiratos_arabes_unidos","17390","externo","2005-06-30",0.05
 "remesas_pais:emiratos_arabes_unidos","17390","externo","2005-09-30",0.09
@@ -64549,6 +64573,7 @@
 "remesas_pais:emiratos_arabes_unidos","17390","externo","2025-12-31",9.73
 "remesas_pais:emiratos_arabes_unidos","17390","externo","2026-03-31",10.63
 "remesas_pais:emiratos_arabes_unidos","17390","externo","2026-06-30",10.67
+"remesas_pais:emiratos_arabes_unidos","17390","externo","2026-09-30",10.48
 "remesas_pais:espana","17391","externo","2005-03-31",275.36
 "remesas_pais:espana","17391","externo","2005-06-30",297.87
 "remesas_pais:espana","17391","externo","2005-09-30",301.76
@@ -64635,6 +64660,7 @@
 "remesas_pais:espana","17391","externo","2025-12-31",587.19
 "remesas_pais:espana","17391","externo","2026-03-31",591.26
 "remesas_pais:espana","17391","externo","2026-06-30",586.27
+"remesas_pais:espana","17391","externo","2026-09-30",588.16
 "remesas_pais:estados_unidos","17392","externo","2005-03-31",317.14
 "remesas_pais:estados_unidos","17392","externo","2005-06-30",338.47
 "remesas_pais:estados_unidos","17392","externo","2005-09-30",379.87
@@ -64721,6 +64747,7 @@
 "remesas_pais:estados_unidos","17392","externo","2025-12-31",1601.57
 "remesas_pais:estados_unidos","17392","externo","2026-03-31",1611.85
 "remesas_pais:estados_unidos","17392","externo","2026-06-30",1601.71
+"remesas_pais:estados_unidos","17392","externo","2026-09-30",1580.57
 "remesas_pais:francia","17393","externo","2005-03-31",2.64
 "remesas_pais:francia","17393","externo","2005-06-30",4.2
 "remesas_pais:francia","17393","externo","2005-09-30",4.06
@@ -64807,6 +64834,7 @@
 "remesas_pais:francia","17393","externo","2025-12-31",42.65
 "remesas_pais:francia","17393","externo","2026-03-31",44.49
 "remesas_pais:francia","17393","externo","2026-06-30",44.36
+"remesas_pais:francia","17393","externo","2026-09-30",43.87
 "remesas_pais:guatemala","17394","externo","2005-03-31",0.95
 "remesas_pais:guatemala","17394","externo","2005-06-30",1.53
 "remesas_pais:guatemala","17394","externo","2005-09-30",1.15
@@ -64893,6 +64921,7 @@
 "remesas_pais:guatemala","17394","externo","2025-12-31",12.44
 "remesas_pais:guatemala","17394","externo","2026-03-31",13.51
 "remesas_pais:guatemala","17394","externo","2026-06-30",13.54
+"remesas_pais:guatemala","17394","externo","2026-09-30",13.32
 "remesas_pais:honduras","17395","externo","2005-03-31",0
 "remesas_pais:honduras","17395","externo","2005-06-30",0
 "remesas_pais:honduras","17395","externo","2005-09-30",0
@@ -64979,6 +65008,7 @@
 "remesas_pais:honduras","17395","externo","2025-12-31",5.48
 "remesas_pais:honduras","17395","externo","2026-03-31",6.94
 "remesas_pais:honduras","17395","externo","2026-06-30",6.8
+"remesas_pais:honduras","17395","externo","2026-09-30",6.64
 "remesas_pais:islas_caiman","17396","externo","2005-03-31",0.42
 "remesas_pais:islas_caiman","17396","externo","2005-06-30",0.55
 "remesas_pais:islas_caiman","17396","externo","2005-09-30",0.47
@@ -65065,6 +65095,7 @@
 "remesas_pais:islas_caiman","17396","externo","2025-12-31",1.53
 "remesas_pais:islas_caiman","17396","externo","2026-03-31",1.45
 "remesas_pais:islas_caiman","17396","externo","2026-06-30",1.55
+"remesas_pais:islas_caiman","17396","externo","2026-09-30",1.63
 "remesas_pais:israel","17397","externo","2005-03-31",1.89
 "remesas_pais:israel","17397","externo","2005-06-30",2.12
 "remesas_pais:israel","17397","externo","2005-09-30",1.75
@@ -65151,6 +65182,7 @@
 "remesas_pais:israel","17397","externo","2025-12-31",10.02
 "remesas_pais:israel","17397","externo","2026-03-31",10.46
 "remesas_pais:israel","17397","externo","2026-06-30",10.31
+"remesas_pais:israel","17397","externo","2026-09-30",10.12
 "remesas_pais:italia","17398","externo","2005-03-31",18.46
 "remesas_pais:italia","17398","externo","2005-06-30",22.4
 "remesas_pais:italia","17398","externo","2005-09-30",21.51
@@ -65237,6 +65269,7 @@
 "remesas_pais:italia","17398","externo","2025-12-31",44.33
 "remesas_pais:italia","17398","externo","2026-03-31",45.52
 "remesas_pais:italia","17398","externo","2026-06-30",45.39
+"remesas_pais:italia","17398","externo","2026-09-30",44.88
 "remesas_pais:mexico","17399","externo","2005-03-31",2.19
 "remesas_pais:mexico","17399","externo","2005-06-30",3.22
 "remesas_pais:mexico","17399","externo","2005-09-30",3.66
@@ -65323,6 +65356,7 @@
 "remesas_pais:mexico","17399","externo","2025-12-31",64.28
 "remesas_pais:mexico","17399","externo","2026-03-31",65.02
 "remesas_pais:mexico","17399","externo","2026-06-30",62.7
+"remesas_pais:mexico","17399","externo","2026-09-30",62.24
 "remesas_pais:panama","17400","externo","2005-03-31",5.87
 "remesas_pais:panama","17400","externo","2005-06-30",6.94
 "remesas_pais:panama","17400","externo","2005-09-30",8.48
@@ -65409,6 +65443,7 @@
 "remesas_pais:panama","17400","externo","2025-12-31",78.54
 "remesas_pais:panama","17400","externo","2026-03-31",75.74
 "remesas_pais:panama","17400","externo","2026-06-30",75.26
+"remesas_pais:panama","17400","externo","2026-09-30",74.49
 "remesas_pais:paises_bajos","17401","externo","2005-03-31",4.87
 "remesas_pais:paises_bajos","17401","externo","2005-06-30",5.47
 "remesas_pais:paises_bajos","17401","externo","2005-09-30",5.27
@@ -65495,6 +65530,7 @@
 "remesas_pais:paises_bajos","17401","externo","2025-12-31",8.09
 "remesas_pais:paises_bajos","17401","externo","2026-03-31",9.83
 "remesas_pais:paises_bajos","17401","externo","2026-06-30",9.68
+"remesas_pais:paises_bajos","17401","externo","2026-09-30",9.5
 "remesas_pais:peru","17402","externo","2005-03-31",0.62
 "remesas_pais:peru","17402","externo","2005-06-30",0.84
 "remesas_pais:peru","17402","externo","2005-09-30",0.72
@@ -65581,6 +65617,7 @@
 "remesas_pais:peru","17402","externo","2025-12-31",71.38
 "remesas_pais:peru","17402","externo","2026-03-31",67.15
 "remesas_pais:peru","17402","externo","2026-06-30",68.81
+"remesas_pais:peru","17402","externo","2026-09-30",68.3
 "remesas_pais:reino_unido","17403","externo","2005-03-31",22.19
 "remesas_pais:reino_unido","17403","externo","2005-06-30",25.51
 "remesas_pais:reino_unido","17403","externo","2005-09-30",25.13
@@ -65667,6 +65704,7 @@
 "remesas_pais:reino_unido","17403","externo","2025-12-31",135.19
 "remesas_pais:reino_unido","17403","externo","2026-03-31",135.62
 "remesas_pais:reino_unido","17403","externo","2026-06-30",132.94
+"remesas_pais:reino_unido","17403","externo","2026-09-30",131.65
 "remesas_pais:republica_dominicana","17404","externo","2005-03-31",1.17
 "remesas_pais:republica_dominicana","17404","externo","2005-06-30",1.63
 "remesas_pais:republica_dominicana","17404","externo","2005-09-30",1.48
@@ -65753,6 +65791,7 @@
 "remesas_pais:republica_dominicana","17404","externo","2025-12-31",13.84
 "remesas_pais:republica_dominicana","17404","externo","2026-03-31",13.05
 "remesas_pais:republica_dominicana","17404","externo","2026-06-30",13.98
+"remesas_pais:republica_dominicana","17404","externo","2026-09-30",13.76
 "remesas_pais:suecia","17405","externo","2005-03-31",0.02
 "remesas_pais:suecia","17405","externo","2005-06-30",0.04
 "remesas_pais:suecia","17405","externo","2005-09-30",0.04
@@ -65839,6 +65878,7 @@
 "remesas_pais:suecia","17405","externo","2025-12-31",7.41
 "remesas_pais:suecia","17405","externo","2026-03-31",7.33
 "remesas_pais:suecia","17405","externo","2026-06-30",7.4
+"remesas_pais:suecia","17405","externo","2026-09-30",7.23
 "remesas_pais:suiza","17406","externo","2005-03-31",2.53
 "remesas_pais:suiza","17406","externo","2005-06-30",2.89
 "remesas_pais:suiza","17406","externo","2005-09-30",3.11
@@ -65925,6 +65965,7 @@
 "remesas_pais:suiza","17406","externo","2025-12-31",26.39
 "remesas_pais:suiza","17406","externo","2026-03-31",26.33
 "remesas_pais:suiza","17406","externo","2026-06-30",24.2
+"remesas_pais:suiza","17406","externo","2026-09-30",24.18
 "remesas_pais:trinidad_y_tobago","17407","externo","2005-03-31",0.86
 "remesas_pais:trinidad_y_tobago","17407","externo","2005-06-30",1.12
 "remesas_pais:trinidad_y_tobago","17407","externo","2005-09-30",1.01
@@ -66011,6 +66052,7 @@
 "remesas_pais:trinidad_y_tobago","17407","externo","2025-12-31",0.28
 "remesas_pais:trinidad_y_tobago","17407","externo","2026-03-31",0.28
 "remesas_pais:trinidad_y_tobago","17407","externo","2026-06-30",0.27
+"remesas_pais:trinidad_y_tobago","17407","externo","2026-09-30",0.27
 "remesas_pais:venezuela","17408","externo","2005-03-31",1.88
 "remesas_pais:venezuela","17408","externo","2005-06-30",3.02
 "remesas_pais:venezuela","17408","externo","2005-09-30",4.42
@@ -66097,6 +66139,7 @@
 "remesas_pais:venezuela","17408","externo","2025-12-31",20.02
 "remesas_pais:venezuela","17408","externo","2026-03-31",20.12
 "remesas_pais:venezuela","17408","externo","2026-06-30",21.01
+"remesas_pais:venezuela","17408","externo","2026-09-30",20.93
 "remesas_pais:sin_discriminar","17409","externo","2005-03-31",32.92
 "remesas_pais:sin_discriminar","17409","externo","2005-06-30",39.18
 "remesas_pais:sin_discriminar","17409","externo","2005-09-30",37.41
@@ -66183,6 +66226,7 @@
 "remesas_pais:sin_discriminar","17409","externo","2025-12-31",39.39
 "remesas_pais:sin_discriminar","17409","externo","2026-03-31",34.32
 "remesas_pais:sin_discriminar","17409","externo","2026-06-30",32.16
+"remesas_pais:sin_discriminar","17409","externo","2026-09-30",32.01
 "remesas_pais:resto_paises","17410","externo","2005-03-31",0.2
 "remesas_pais:resto_paises","17410","externo","2005-06-30",1.88
 "remesas_pais:resto_paises","17410","externo","2005-09-30",1.76
@@ -66269,6 +66313,7 @@
 "remesas_pais:resto_paises","17410","externo","2025-12-31",43.27
 "remesas_pais:resto_paises","17410","externo","2026-03-31",45.14
 "remesas_pais:resto_paises","17410","externo","2026-06-30",43.92
+"remesas_pais:resto_paises","17410","externo","2026-09-30",43.43
 "remesas_pais:total_paises","17411","externo","2005-03-31",731.13
 "remesas_pais:total_paises","17411","externo","2005-06-30",803.26
 "remesas_pais:total_paises","17411","externo","2005-09-30",851.47
@@ -66355,6 +66400,7 @@
 "remesas_pais:total_paises","17411","externo","2025-12-31",3336.18
 "remesas_pais:total_paises","17411","externo","2026-03-31",3346.96
 "remesas_pais:total_paises","17411","externo","2026-06-30",3330.06
+"remesas_pais:total_paises","17411","externo","2026-09-30",3300.45
 "deuda_pib","15328","fiscal","1995-12-01",11.99
 "deuda_pib","15328","fiscal","1996-12-01",12.39
 "deuda_pib","15328","fiscal","1997-12-01",15.58
