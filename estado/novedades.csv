@@ -1,6 +1,1 @@
-"clave","id","tablero","nombre","periodicidad","periodo_anterior","periodo_nuevo","valor"
-"itcr","235","externo","Índice de la tasa de cambio real, según IPC, ponderaciones totales (ITCRIPC (T))","Mensual","2026-10-31","2026-11-30",100.87
-"tdi_ipp","17510","externo","Índice de términos de intercambio, según ipp","Mensual","2026-10-31","2026-11-30",125.31
-"m1","168","monetaria","M1, mensual","Mensual","2026-10-31","2026-11-30",238600.03
-"m2","169","monetaria","M2, mensual","Mensual","2026-10-31","2026-11-30",1001793.8
-"m3","170","monetaria","M3, mensual","Mensual","2026-10-31","2026-11-30",1074580.3
+"clave"
